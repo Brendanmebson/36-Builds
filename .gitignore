@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.local
+dist/
+build/
+.next/
+__pycache__/
+.venv/
+coverage/
+playwright-report/
+test-results/
+.expo/
+.DS_Store
+
+.build/
+
+# Each project folder is its own git repo (pushed by sync-all.sh)
+/0[1-9]-*/
+/1[0-2]-*/
