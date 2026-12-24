@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/brendan/Documents/Docs/Build/sync-all.sh \"Auto-sync from Claude session\" >> /Users/brendan/Documents/Docs/Build/.build/sync.log 2>&1 || true",
+            "timeout": 180,
+            "statusMessage": "Syncing project repos to GitHub..."
+          }
+        ]
+      }
+    ]
+  }
+}
